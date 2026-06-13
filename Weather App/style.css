@@ -60,7 +60,7 @@ body{
   font-weight: 400;
   margin-top: -10px;
 }
-.datails{
+.details{
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -68,13 +68,28 @@ body{
   margin-top: 50px;
 }
 .col{
-  dispaly: flex;
+  display: flex;
   align-items: center;
   text-align: left;
 }
 .col img{
   width: 40px;
   margin-right: 10px;
+}
+.humidity, .wind{
+  font-size: 28px;
+  margin-top: -6px;
+  font-weight: 500;
+}
+.error{
+    text-align: left;
+    margin-left: 10px;
+    font-size: 14px;
+    margin-top: 10px;
+    display: none;
+}
+.weather{
+    display: none;
 }
 /* .weather{
     display: block;
